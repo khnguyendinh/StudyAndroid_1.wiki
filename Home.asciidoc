@@ -8,3 +8,21 @@ So the list lessons is :
 . Handler
 . Recycle View
 . Splash Screen
+. Volley
+. MVP
+. BroastCastReceiver
+. Animation
+. VideoView
+. WebView
+. DatePicker-TimePicker
+. ListView
+. Galary
+. Sqlite
+. Storage
+. ContentProvider
+. Intent
+. Service
+. Menu
+. Dialog,Toast
+. Camera
+. Wallpaper
