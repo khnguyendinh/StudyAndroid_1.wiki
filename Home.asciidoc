@@ -1,6 +1,8 @@
 Welcome to the StudyAndroid_1 wiki!
+
  This is Lessons when I learn with Mr Thang. He is my friend and my teacher .
 So the list lessons is : 
+
 . Asyntask
 . Fragment
 . Handler
